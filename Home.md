@@ -1,3 +1,3 @@
 Welcome to the testing wiki!
 
-[[BLah]This-is-another-page]
+[[BLah|This-is-another-page]]
